@@ -2,26 +2,18 @@
 
 Welcome to our GitHub learning community! Please add your introduction below following the template.
 
-## Example
 
-### John Doe (Example)
-- **GitHub Username:** @johndoe
-- **Location:** San Francisco, CA
-- **Background:** Computer Science student learning web development
-- **Learning Goals:** Master Git workflows and collaborative development
-- **Fun Fact:** I can solve a Rubik's cube in under 2 minutes!
-- **Date Added:** January 15, 2024
 
+### Nipuna Sahan
+- **GitHub Username:**@nipunas025
+- **Location:** Japan 🇯🇵
+- **Background:** Information Systems student with a strong interest in software engineering and real-world problem solving
+- **Learning Goals:**Improve Git & GitHub workflows, strengthen Java and Python skills, and contribute to open-source projects
+- **Fun Fact:** I love learning new technologies and aim to build projects that make a real impact
+- **Date Added:** February 2, 2026
 ---
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
 
 
